@@ -10,7 +10,7 @@ from matplotlib.widgets import Button
 
 # ===== MOON PARAMETERS ======
 
-N = 2200  # Particle Count
+N = 4200  # Particle Count
 R = 6.0  # Initial Spawn Radius
 dt = 0.01  # Timestep
 
